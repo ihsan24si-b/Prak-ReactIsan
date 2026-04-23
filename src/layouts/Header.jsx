@@ -23,7 +23,7 @@ export default function Header() {
                 </div>
              
                 <div id="profile-container" className="flex items-center space-x-4 border-l pl-4 border-gray-300">
-                    <span id="profile-text"> Hello, <b>Afii</b> </span>
+                    <span id="profile-text"> Hello, <b>Ihsan Yazid</b> </span>
                     <img id="profile-avatar" src="https://avatar.iran.liara.run/public/28" className="w-10 h-10 rounded-full" />
                 </div>
             </div>

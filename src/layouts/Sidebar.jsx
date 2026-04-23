@@ -1,14 +1,8 @@
 import { MdSpaceDashboard, MdListAlt, MdPeople, MdFastfood, MdError, MdLock, MdBlock } from "react-icons/md";
-import { NavLink } from "react-router-dom"; // Link diganti menjadi NavLink
 
 export default function Sidebar() {
-    // Fungsi untuk menentukan class berdasarkan status active
-    const menuClass = ({ isActive }) =>
-        `flex cursor-pointer items-center rounded-xl p-4 space-x-2 transition-all ${
-            isActive
-                ? "text-hijau bg-green-200 font-extrabold"
-                : "text-gray-600 hover:text-hijau hover:bg-green-200 hover:font-extrabold"
-        }`;
+    // Styling dasar untuk menu
+    const menuClass = "flex cursor-pointer items-center rounded-xl p-4 space-x-2 transition-all text-gray-600 hover:text-hijau hover:bg-green-200 hover:font-extrabold";
 
     return (
         <div id="sidebar" className="flex min-h-screen w-90 flex-col bg-white p-10 shadow-lg">
@@ -23,52 +17,54 @@ export default function Sidebar() {
                 <ul id="menu-list" className="space-y-3">
                     {/* DASHBOARD */}
                     <li>
-                        <NavLink id="menu-1" to="/" className={menuClass}>
+                        <a href="/" id="menu-1" className={menuClass}>
                             <MdSpaceDashboard className="mr-4 text-xl" />
                             Dashboard
-                        </NavLink>
+                        </a>
                     </li>
 
                     {/* ORDERS */}
                     <li>
-                        <NavLink id="menu-2" to="/orders" className={menuClass}>
+                        <a href="/orders" id="menu-2" className={menuClass}>
                             <MdListAlt className="mr-4 text-xl" />
                             Orders
-                        </NavLink>
+                        </a>
                     </li>
 
                     {/* CUSTOMERS */}
                     <li>
-                        <NavLink id="menu-3" to="/customers" className={menuClass}>
+                        <a href="/customers" id="menu-3" className={menuClass}>
                             <MdPeople className="mr-4 text-xl" />
                             Customers
-                        </NavLink>
+                        </a>
                     </li>
 
                     {/* PRODUCTS */}
                     <li>
-                        <NavLink id="menu-4" to="/products" className={menuClass}>
+                        <a href="/products" id="menu-4" className={menuClass}>
                             <MdFastfood className="mr-4 text-xl" />
                             Products
-                        </NavLink>
+                        </a>
                     </li>
+
+                    {/* ERROR PAGES */}
                     <li>
-                        <NavLink to="/error-400" className={menuClass}>
+                        <a href="/error-400" className={menuClass}>
                             <MdError className="mr-4 text-xl text-orange-500" />
                             Error 400
-                        </NavLink>
+                        </a>
                     </li>
                     <li>
-                        <NavLink to="/error-401" className={menuClass}>
+                        <a href="/error-401" className={menuClass}>
                             <MdLock className="mr-4 text-xl text-red-400" />
                             Error 401
-                        </NavLink>
+                        </a>
                     </li>
                     <li>
-                        <NavLink to="/error-403" className={menuClass}>
+                        <a href="/error-403" className={menuClass}>
                             <MdBlock className="mr-4 text-xl text-red-600" />
                             Error 403
-                        </NavLink>
+                        </a>
                     </li>
                 </ul>
             </div>
