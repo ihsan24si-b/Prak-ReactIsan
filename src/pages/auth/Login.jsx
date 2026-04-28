@@ -66,7 +66,7 @@ export default function Login() {
   const loadingInfo = loading ? (
     <div className="bg-gray-200 mb-5 p-5 text-sm rounded flex items-center">
       <ImSpinner2 className="me-2 animate-spin" />
-      Mohon Tunggu...
+      Mohon Tunggu..
     </div>
   ) : null;
 
