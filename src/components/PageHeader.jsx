@@ -8,8 +8,7 @@ export default function PageHeader({ title, breadcrumb, children }) {
                 <nav id="breadcrumb-links" className="flex items-center font-medium space-x-2 mt-2">
                     <span className="text-gray-400">Dashboard</span>
                     <span className="text-gray-400">/</span>
-                    {/* Render breadcrumb jika array, atau string biasa */}
-                    <span className="text-hijau">
+                    <span className="text-blue-600">
                         {Array.isArray(breadcrumb) ? breadcrumb.join(" / ") : breadcrumb}
                     </span>
                 </nav>
